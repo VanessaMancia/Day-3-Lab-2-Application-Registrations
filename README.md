@@ -1,1 +1,82 @@
-# Day-3-Lab-2-Application-Registrations
+# Day 3 · Lab 2 — Application Registrations
+
+> Hands-on lab from the CyberAndChill SC-300 bootcamp (independent practice, not official Microsoft training).
+> SC-300 domain: **Plan and implement workload identities**
+
+## Objective
+Register a single-tenant **public client** application, configure it for the device-code flow,
+confirm that its only permission is delegated Microsoft Graph **User.Read**, and locate its
+**service principal** (enterprise application) in the tenant.
+
+## Environment
+| Item | Value |
+|---|---|
+| Tenant | Nonproduction Entra test tenant (Security Defaults ON) |
+| Configuring account | `SC300-Lab-Admin` with a temporary **Cloud Application Administrator** role |
+| App registration | `SC300-Lab-Graph` (single tenant) |
+| Credentials | None. Public client; no client secret or certificate |
+| Cost | No Azure resources; no extra licenses |
+
+## Key concepts
+- **App registration (application object):** the app's global definition, including sign-in settings, redirect URIs and requested permissions.
+- **Service principal (enterprise app):** the app's local identity in a tenant. Access, consent and sign-ins attach to it.
+- Both share the same **Application (client) ID** but have **different Object IDs**.
+- **Public client:** an app that can't keep a secret (desktop/CLI/mobile). It uses flows such as device code instead of a client secret.
+- **Delegated permission:** the app acts *on behalf of a signed-in user*. **Application permission:** the app acts *as itself* with no user.
+
+## Least-privilege approach
+- Same temporary Cloud Application Administrator role as Lab 1, assigned by a separate Global Admin with a 12/20/2026 end date.
+- Only delegated `User.Read`. No admin consent granted, no secrets, no directory-wide permissions.
+
+## Steps and evidence
+
+### 1. Register a single-tenant application
+![Figure 2.1](screenshots/day-03/lab-02/01-registration-values.png)
+*Figure 2.1 – Registering SC300-Lab-Graph as a single-tenant application with no redirect URI.*
+
+### 2. Identify the application
+![Figure 2.2](screenshots/day-03/lab-02/02-application-overview.png)
+*Figure 2.2 – App registration overview showing the Application (client) ID, Object ID and Directory (tenant) ID (redacted).*
+
+### 3. Add the Mobile and desktop platform
+![Figure 2.3](screenshots/day-03/lab-02/03-native-redirect.png)
+*Figure 2.3 – Mobile and desktop applications platform with the native-client redirect URI.*
+
+### 4. Enable public client flows
+![Figure 2.4](screenshots/day-03/lab-02/04-public-client-flows-enabled.png)
+*Figure 2.4 – Allow public client flows = Enabled, required for the device-code flow in Lab 3.*
+
+### 5. Verify the delegated permission
+![Figure 2.5](screenshots/day-03/lab-02/05-delegated-user-read.png)
+*Figure 2.5 – Only configured permission: Microsoft Graph User.Read (Delegated). Admin consent not granted.*
+
+### 6. Confirm no credentials exist
+![Figure 2.6](screenshots/day-03/lab-02/06-no-credentials.png)
+*Figure 2.6 – Certificates & secrets: no client secrets or certificates.*
+
+### 7. Find the service principal
+![Figure 2.7](screenshots/day-03/lab-02/07-service-principal.png)
+*Figure 2.7 – Enterprise application for SC300-Lab-Graph. Same Application ID as the registration, different Object ID.*
+
+## Validation checklist
+- [ ] Exactly one SC300-Lab-Graph registration, single tenant
+- [ ] Native redirect URI saved; public client flows enabled
+- [ ] Only permission: Microsoft Graph User.Read (Delegated); no admin consent
+- [ ] No client secret or certificate
+- [ ] Enterprise app has the same Application ID and a different Object ID
+
+## Findings / notes
+- <Anything that differed from the guide, e.g. menu labels such as "Authentication (Preview)".>
+- Lab 1 paused: Microsoft's hosted SAML Toolkit returned "Error 403 – This web app is stopped" on 12/13/2026. Lab 2 has no dependency on it.
+
+## Cleanup / state after lab
+- SC300-Lab-Graph is kept for Day 3 Lab 3.
+- Temporary role: <removed on DATE / kept until DATE to finish Lab 1. Fill in what actually happened.>
+
+## Skills demonstrated
+App registration · application vs. service principal objects · public client / device-code configuration ·
+delegated vs. application permissions · least-privilege permission design
+
+## Redaction
+Tenant IDs, object IDs, client IDs, request IDs, IP addresses and full UPNs are blurred in all screenshots.
+In Figure 2.7, the Application ID is masked except for its last 4 characters, so the match with Figure 2.2 is still visible.
