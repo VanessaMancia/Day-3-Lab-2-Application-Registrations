@@ -31,7 +31,8 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 ## Steps and evidence
 
 ### 1. Register a single-tenant application
-![Figure 2.1](screenshots/day-03/lab-02/01-registration-values.png)
+<img width="746" height="374" alt="image" src="https://github.com/user-attachments/assets/6ecbb3fb-f7d7-4e4a-9f48-71681b5e246d" />
+
 *Figure 2.1 – Registering SC300-Lab-Graph as a single-tenant application with no redirect URI.*
 
 ### 2. Identify the application
