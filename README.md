@@ -46,7 +46,8 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 *Figure 2.3 – Mobile and desktop applications platform with the native-client redirect URI.*
 
 ### 4. Enable public client flows
-![Figure 2.4](screenshots/day-03/lab-02/04-public-client-flows-enabled.png)
+<img width="730" height="285" alt="image" src="https://github.com/user-attachments/assets/fe62abb8-9aed-4f0e-b394-7cfad347aeb6" />
+
 *Figure 2.4 – Allow public client flows = Enabled, required for the device-code flow in Lab 3.*
 
 ### 5. Verify the delegated permission
