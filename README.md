@@ -41,7 +41,8 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 *Figure 2.2 – App registration overview showing the Application (client) ID, Object ID and Directory (tenant) ID (redacted).*
 
 ### 3. Add the Mobile and desktop platform
-![Figure 2.3](screenshots/day-03/lab-02/03-native-redirect.png)
+<img width="782" height="298" alt="image" src="https://github.com/user-attachments/assets/e1f11e36-c2b6-4d9b-aa99-33ecc6021b05" />
+
 *Figure 2.3 – Mobile and desktop applications platform with the native-client redirect URI.*
 
 ### 4. Enable public client flows
