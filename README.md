@@ -76,10 +76,6 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 - The app registration (the application object) and the enterprise app (the service principal) share the same Application (client) ID.
 - They're separate objects, each with its own Object ID.
 
-## Cleanup / state after lab
-- SC300-Lab-Graph is kept for Day 3 Lab 3.
-- Temporary role: <removed on DATE / kept until DATE to finish Lab 1. Fill in what actually happened.>
-
 ## Skills demonstrated
 App registration · application vs. service principal objects · public client / device-code configuration ·
 delegated vs. application permissions · least-privilege permission design
