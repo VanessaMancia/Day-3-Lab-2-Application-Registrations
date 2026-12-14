@@ -61,7 +61,8 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 *Figure 2.6 – Certificates & secrets: no client secrets, certificates, or federated credentials.*
 
 ### 7. Find the service principal
-![Figure 2.7](screenshots/day-03/lab-02/07-service-principal.png)
+<img width="755" height="410" alt="image" src="https://github.com/user-attachments/assets/f78f2e63-0312-4ffd-9ebb-3aef20dc52fb" />
+
 *Figure 2.7 – Enterprise application for SC300-Lab-Graph. Same Application ID as the registration, different Object ID.*
 
 ## Validation checklist
