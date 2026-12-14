@@ -51,7 +51,8 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 *Figure 2.4 – Allow public client flows = Enabled, required for the device-code flow in Lab 3.*
 
 ### 5. Verify the delegated permission
-![Figure 2.5](screenshots/day-03/lab-02/05-delegated-user-read.png)
+<img width="730" height="325" alt="image" src="https://github.com/user-attachments/assets/ed52810f-6c6d-4a2a-b877-ab7ff5c37cdb" />
+
 *Figure 2.5 – Only configured permission: Microsoft Graph User.Read (Delegated). Admin consent not granted.*
 
 ### 6. Confirm no credentials exist
