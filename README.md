@@ -56,8 +56,9 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 *Figure 2.5 – Only configured permission: Microsoft Graph User.Read (Delegated). Admin consent not granted.*
 
 ### 6. Confirm no credentials exist
-![Figure 2.6](screenshots/day-03/lab-02/06-no-credentials.png)
-*Figure 2.6 – Certificates & secrets: no client secrets or certificates.*
+<img width="746" height="294" alt="image" src="https://github.com/user-attachments/assets/dd6b1ba5-7f07-47d4-8bd9-c429d77bdee3" />
+
+*Figure 2.6 – Certificates & secrets: no client secrets, certificates, or federated credentials.*
 
 ### 7. Find the service principal
 ![Figure 2.7](screenshots/day-03/lab-02/07-service-principal.png)
