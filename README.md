@@ -36,7 +36,8 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 *Figure 2.1 – Registering SC300-Lab-Graph as a single-tenant application with no redirect URI.*
 
 ### 2. Identify the application
-![Figure 2.2](screenshots/day-03/lab-02/02-application-overview.png)
+<img width="755" height="328" alt="image" src="https://github.com/user-attachments/assets/09068151-5d30-463e-8853-cbfc3ea63327" />
+
 *Figure 2.2 – App registration overview showing the Application (client) ID, Object ID and Directory (tenant) ID (redacted).*
 
 ### 3. Add the Mobile and desktop platform
