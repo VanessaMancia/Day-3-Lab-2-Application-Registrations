@@ -73,8 +73,8 @@ confirm that its only permission is delegated Microsoft Graph **User.Read**, and
 - [ ] Enterprise app has the same Application ID and a different Object ID
 
 ## Findings / notes
-- <Anything that differed from the guide, e.g. menu labels such as "Authentication (Preview)".>
-- Lab 1 paused: Microsoft's hosted SAML Toolkit returned "Error 403 – This web app is stopped" on 12/13/2026. Lab 2 has no dependency on it.
+- The app registration (the application object) and the enterprise app (the service principal) share the same Application (client) ID.
+- They're separate objects, each with its own Object ID.
 
 ## Cleanup / state after lab
 - SC300-Lab-Graph is kept for Day 3 Lab 3.
